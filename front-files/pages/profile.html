@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Profile — Project Skibidi Cleanse</title>
+
+  <link rel="stylesheet" href="../src/css/style.css">
+  <link rel="stylesheet" href="../src/css/profile.css">
+</head>
+
+<body class="dark-bg">
+
+<div class="feed-body">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="nav-left">
+      <img src="../assets/img/logo.png" class="logo-sm" alt="Logo">
+    </div>
+
+    <nav class="side-nav">
+      <a href="feed.html">Home Feed</a>
+      <a href="profile.html" class="active">Profile</a>
+      <a href="leaderboard.html">Leaderboards</a>
+      <a href="../index.html">Logout</a>
+    </nav>
+
+    <div class="side-footer">
+      <p>&copy; 2025 Project Skibidi Cleanse</p>
+    </div>
+  </aside>
+
+  <!-- MAIN PROFILE -->
+  <main class="main-feed profile-main">
+
+    <div class="profile-panel">
+
+      <img src="../assets/img/profile-placeholder.svg" class="avatar-lg" alt="profile">
+
+      <h2 id="profileName">Agent: Cleanser</h2>
+      <p class="muted">Status: Active — Under observation</p>
+
+      <div class="stats">
+        <div>
+          <strong id="postCount">0</strong>
+          <div class="muted">Posts</div>
+        </div>
+        <div>
+          <strong>3</strong>
+          <div class="muted">Following</div>
+        </div>
+        <div>
+          <strong>128</strong>
+          <div class="muted">Clean Points</div>
+        </div>
+      </div>
+
+      <div class="bio">
+        <p>Professional brainrot eradicator. Loves memes, hates cringe.</p>
+      </div>
+
+      <!-- RECENT POSTS -->
+      <h3 class="gallery-title">Recent Posts</h3>
+
+      <div class="post-gallery" id="profileGallery">
+        <img src="../assets/img/brainrot1.jpg" alt="Recent post 1">
+        <img src="../assets/img/brainrot2.jpg" alt="Recent post 2">
+        <img src="../assets/img/brainrot3.jpg" alt="Recent post 3">
+      </div>
+
+    </div>
+
+    <!-- USER POSTS FEED (future dynamic posts) -->
+    <div class="feed-list" id="userPosts"></div>
+
+  </main>
+
+</div>
+
+</body>
+</html>

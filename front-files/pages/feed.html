@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Feed — Project Skibidi Cleanse</title>
+  <link rel="stylesheet" href="../src/css/style.css">
+</head>
+<body>
+
+  <div class="feed-body">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="nav-left">
+        <img src="../assets/img/logo.png" class="logo-sm" alt="logo">
+      </div>
+      <nav class="side-nav">
+        <a href="feed.html" class="active">Home Feed</a>
+        <a href="profile.html">Profile</a>
+        <a href="leaderboard.html">Leaderboards</a>
+        <a href="../index.html">Logout</a>
+      </nav>
+      <div class="side-footer">
+        <p>&copy; 2025 Project Skibidi Cleanse</p>
+      </div>
+    </aside>
+
+    <!-- MAIN FEED -->
+    <main class="main-feed">
+
+      <!-- Compose Section -->
+      <div class="compose">
+        <img src="../assets/img/profile-placeholder.svg" alt="Avatar" class="avatar">
+        <input type="text" id="postInput" placeholder="What's on your mind?" />
+        <button id="postBtn">Post</button>
+      </div>
+
+      <!-- FEED -->
+      <div class="feed-list" id="feedContainer"></div>
+
+    </main>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="../src/js/feed.js"></script>
+</body>
+</html>

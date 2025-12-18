@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Login — Project Skibidi Cleanse</title>
+  <link rel="stylesheet" href="../src/css/style.css">
+</head>
+<body class="dark-bg centered">
+
+  <div class="auth-card">
+    <img src="../assets/img/logo.svg" class="logo-md" alt="logo">
+    <h2>Welcome back</h2>
+    <p class="muted">Enter a registered username and password to continue.</p>
+
+    <input id="username" placeholder="Username" aria-label="username">
+    <input id="password" placeholder="Password" type="password" aria-label="password">
+
+    <div class="auth-actions">
+      <button id="loginBtn" type="button">Enter Feed</button>
+      <a class="link" href="signup.html">Create account</a>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="../src/js/auth.js"></script>
+
+</body>
+</html>
